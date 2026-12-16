@@ -1,0 +1,6 @@
+/results/
+/btc_data/
+*.mat
+*.asv
+*.m~
+.DS_Store
