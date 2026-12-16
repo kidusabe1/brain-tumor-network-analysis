@@ -30,3 +30,9 @@ Structural_Results_Summary             % Summary tables and figures
 Structural_Results_Summary('pairedFC') % Paired FC modularity and hub figure only
 fc_lesioning_report                   % FC lesioning tables and figure
 ```
+
+## BrainNet Viewer
+
+Run `brainnet_hub_visualization` from the repository root in MATLAB. It reads the saved FC hub classifications and the included [region coordinates](results/08_Intermediate_Data/coordinates.mat). Open `results/09_BrainNet/nodeROIs.node` in BrainNet Viewer. The accompanying CSV lists all 68 regional values.
+
+For participants with both visits, the map shows the change in glioma hub prevalence minus the change in control hub prevalence. It uses the control group's mean coordinates. Column 4 gives the signed difference in change. Column 5 scales its absolute value by eight, with zero size below a 10 percentage point difference. This display cutoff has no statistical significance interpretation.

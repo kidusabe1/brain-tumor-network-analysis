@@ -9,6 +9,7 @@ paths.correlations = fullfile(root,'05_Correlations');
 paths.figures = fullfile(root,'06_Figures');
 paths.summary = fullfile(root,'07_Summary');
 paths.intermediate = fullfile(root,'08_Intermediate_Data');
+paths.brainnet = fullfile(root,'09_BrainNet');
 folders = struct2cell(paths);
 for i = 1:numel(folders)
     if ~isfolder(folders{i}), mkdir(folders{i}); end
