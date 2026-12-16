@@ -2,7 +2,7 @@
 %% LOADING DATA
 %% settings
 analysisDir = fileparts(mfilename('fullpath'));
-dataDir = fullfile(fileparts(analysisDir),'btc_data');
+dataDir = fullfile(analysisDir,'btc_data');
 paths = networkHelpers.resultFolders();
 bctDir = getenv('BCT_ROOT');
 if isempty(bctDir)

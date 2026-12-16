@@ -19,7 +19,7 @@ else
     bct = getenv('BCT_ROOT');
     if isempty(bct), bct = fullfile(getenv('HOME'),'Desktop','NN','BCT','2019_03_03_BCT'); end
     if isempty(which('clustering_coef_bu')), addpath(bct); end
-    centres = readtable(fullfile(fileparts(root),'btc_data','postop',scans.ids(end),'SC','centres.txt'), ...
+    centres = readtable(fullfile(root,'btc_data','postop',scans.ids(end),'SC','centres.txt'), ...
         'FileType','text','ReadVariableNames',false);
     regions = string(centres.Var1);
     C_rem_each = zeros(size(scans.Afc,1),size(scans.Afc,3));

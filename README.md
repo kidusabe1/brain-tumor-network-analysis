@@ -4,25 +4,13 @@ MATLAB analysis of structural and functional brain connectivity in controls and 
 
 ## Setup
 
-Use MATLAB with the Statistics and Machine Learning Toolbox and the Brain Connectivity Toolbox (BCT, 2019-03-03). The analysis uses the study's 68-region parcellation. Supply the study data locally in a sibling folder alongside the repository.
+Use MATLAB with the Statistics and Machine Learning Toolbox and the Brain Connectivity Toolbox (BCT, 2019-03-03). The analysis uses the study's 68-region parcellation.
 
-```text
-parent/
-├── brain-tumor-network-analysis/
-│   ├── network_analysis.m
-│   └── +networkHelpers/
-└── btc_data/
-    ├── preop/
-    │   ├── participants.tsv
-    │   └── sub-*/
-    │       ├── FC.mat
-    │       └── SC/
-    │           ├── weights.txt
-    │           └── centres.txt
-    └── postop/  (same layout)
-```
+## Data and results
 
-Each FC.mat must contain FC_cc_DK68. The participant tables must follow the study schema used in network_analysis.m. The script rescales structural weights by 75,000 to recover streamline counts.
+The repository includes the analysis inputs for 36 baseline and 27 follow-up scans, plus the full-run outputs under [results](results/). The [btc_data](btc_data/) folder contains the participant columns and connectivity data used by the scripts. The source dataset includes additional variables and time series.
+
+Hannelore Aerts and Daniele Marinazzo, *Brain Tumor Connectomics*. This dataset was obtained from the OpenNeuro database. The source metadata lists PDDL v1.0. See the [preoperative dataset](https://doi.org/10.18112/openneuro.ds001226.v1.0.0), [postoperative dataset](https://doi.org/10.18112/openneuro.ds002080.v1.0.0), and [data descriptor](https://doi.org/10.1038/s41597-022-01806-4).
 
 ## Run
 
@@ -42,5 +30,3 @@ Structural_Results_Summary             % Summary tables and figures
 Structural_Results_Summary('pairedFC') % Paired FC modularity and hub figure only
 fc_lesioning_report                   % FC lesioning tables and figure
 ```
-
-Participant data and generated results are excluded from version control.

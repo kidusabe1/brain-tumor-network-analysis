@@ -1,6 +1,6 @@
-/results/
-/btc_data/
 *.mat
+!btc_data/*/sub-*/FC.mat
+!results/*/*.mat
 *.asv
 *.m~
 .DS_Store

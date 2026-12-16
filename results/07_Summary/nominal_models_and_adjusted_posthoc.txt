@@ -1,0 +1,22 @@
+Analysis	Metric	K	Effect	Comparison	PermutationP	BonferroniP	BonferroniN	MeanFirst	MeanSecond	NFirst	NSecond	DensityPercent
+Mixed model	fc number of modules	NaN	Group		0.030969030969031	NaN	NaN	NaN	NaN	NaN	NaN	25
+Mixed model	fc modularity	NaN	Group × session		0.013986013986014	NaN	NaN	NaN	NaN	NaN	NaN	25
+Mixed model	fc intermodule weight	NaN	Group × session		0.00799200799200799	NaN	NaN	NaN	NaN	NaN	NaN	25
+Mixed model	fc number of hubs	NaN	Group × session		0.011988011988012	NaN	NaN	NaN	NaN	NaN	NaN	25
+Mixed model	sc modularity	NaN	Group × session		0.024975024975025	NaN	NaN	NaN	NaN	NaN	NaN	25
+Mixed model	Weighted rich club	2	Group		0.04995004995005	NaN	NaN	NaN	NaN	NaN	NaN	25
+Mixed model	Weighted rich club	9	Group		0.042957042957043	NaN	NaN	NaN	NaN	NaN	NaN	25
+Mixed model	Weighted rich club	16	Group		0.023976023976024	NaN	NaN	NaN	NaN	NaN	NaN	25
+Mixed model	Weighted rich club	23	Group		0.046953046953047	NaN	NaN	NaN	NaN	NaN	NaN	25
+Mixed model	Binary rich club	9	Group × session		0.02997002997003	NaN	NaN	NaN	NaN	NaN	NaN	25
+Mixed model	Weighted rich club	9	Group × session		0.030969030969031	NaN	NaN	NaN	NaN	NaN	NaN	25
+Mixed model	fc global efficiency	NaN	Group × session		0.04995004995005	NaN	NaN	NaN	NaN	NaN	NaN	15
+Mixed model	fc modularity	NaN	Group × session		0.024975024975025	NaN	NaN	NaN	NaN	NaN	NaN	15
+Mixed model	sc global efficiency	NaN	Group × session		0.04995004995005	NaN	NaN	NaN	NaN	NaN	NaN	15
+Post-hoc	Weighted rich club	9	Baseline	Glioma vs. control	0.014985014985015	0.044955044955045	3	1.08353886187721	1.05080961640901	11	11	25
+Post-hoc	Weighted rich club	16	Baseline	Glioma vs. control	0.010989010989011	0.032967032967033	3	1.27204832147241	1.20001628258218	11	11	25
+Post-hoc	fc modularity	NaN	Paired change	Glioma vs. control	0.004995004995005	0.014985014985015	3	0.11326320186431	0.00692920898738078	7	10	25
+Post-hoc	fc modularity	NaN	Within-group change	glioma	0.0145	0.0435	3	0.11326320186431	NaN	7	NaN	25
+Post-hoc	fc number of hubs	NaN	Paired change	Glioma vs. control	0.003996003996004	0.011988011988012	3	-3.71428571428571	0.6	7	10	25
+Post-hoc	sc modularity	NaN	Paired change	Glioma vs. control	0.00599400599400599	0.017982017982018	3	0.00396495625027471	-0.00992105263157898	7	10	25
+Post-hoc	sc modularity	NaN	Within-group change	control	0.0063	0.0189	3	-0.00992105263157898	NaN	10	NaN	25

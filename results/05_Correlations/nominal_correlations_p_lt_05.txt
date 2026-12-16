@@ -1,0 +1,5 @@
+Metric	Visit	Outcome	R	P
+fc modularity	Before	suppression	0.428931118961201	0.0323940736265253
+Control	Before	SC vs FC (edges, descriptive)	0.379002697407869	5.77619188612649e-57
+Glioma	Before	SC vs FC (edges, descriptive)	0.439100073859354	8.42378656698574e-80
+Meningioma	Before	SC vs FC (edges, descriptive)	0.395597436594098	1.56325958475452e-65

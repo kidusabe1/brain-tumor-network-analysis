@@ -1,0 +1,3 @@
+Metric	K	Effect	Comparison	MeanFirst	MeanSecond	PermutationP	BonferroniP	FirstMinusSecond	HigherMeanGroup	PassesBonferroni
+Weighted rich club	9	Baseline	Glioma vs. control	1.08353886187721	1.05080961640901	0.014985014985015	0.044955044955045	0.0327292454682035	Glioma	1
+Weighted rich club	16	Baseline	Glioma vs. control	1.27204832147241	1.20001628258218	0.010989010989011	0.032967032967033	0.0720320388902334	Glioma	1

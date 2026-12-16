@@ -1,0 +1,37 @@
+participant_id	sex	age	tumor type & grade	tumor size (cub cm)	RTI_fiveRT	SOC_prob_minmoves	SSP_spanlength	ERQ reappraisal	ERQ suppression
+sub-CON01	M	49	none	0	455	5	5	27	18
+sub-CON02	M	64	none	0	315.5	9	6	27	24
+sub-CON03	F	53	none	0	351.5	8	5	13	4
+sub-CON04	F	53	none	0	343.5	8	4	16	15
+sub-CON05	M	49	none	0	310.5	8	7	31	13
+sub-CON06	M	72	none	0	367	3	5	18	12
+sub-CON07	F	48	none	0	373	10	8	14	17
+sub-CON08	M	75	none	0	414.5	7	5	28	16
+sub-CON09	M	58	none	0	421	10	5	24	4
+sub-CON10	M	52	none	0	257	7	7	31	19
+sub-CON11	F	72	none	0	419.5	8	5	25	12
+sub-PAT01	F	67	Meningioma I	1.69	353	7	3	29	18
+sub-PAT02	F	49	Meningioma I	0.75	450.5	5	4	23	14
+sub-PAT03	F	60	Meningioma I	78.44	430.5	8	5	22	14
+sub-PAT05	F	40	Oligo-astrocytoma II	12.95	359	10	5	31	15
+sub-PAT06	F	67	Meningioma I	12.81	402	8	5	31	8
+sub-PAT07	M	55	Ependymoma II	33.94	415	6	5	6	6
+sub-PAT08	M	51	Meningioma I	16.81	402	9	5	30	7
+sub-PAT10	F	77	Meningioma I	0.59	407	10	4	17	13
+sub-PAT11	F	74	Meningioma II	20.73	375.5	9	5	13	17
+sub-PAT13	F	40	Meningioma I	2.09	332	9	6	21	13
+sub-PAT14	F	74	Meningioma I	3.45	397.5	6	5	33	19
+sub-PAT15	F	57	Meningioma I	2.13	305.5	7	6	25	8
+sub-PAT16	M	39	Anaplastic astrocytoma II-III	50.24	361.5	8	6	24	17
+sub-PAT17	F	49	Meningioma I	0.58	320	9	7	30	9
+sub-PAT19	F	44	Meningioma I	2.64	369.5	9	6	18	20
+sub-PAT20	F	70	Anaplastic astrocytoma III	15.24	424	5	4	25	4
+sub-PAT22	M	53	Oligodendroglioma II	15.16	n/a	n/a	n/a	24	19
+sub-PAT23	M	74	Meningioma I	89.56	510.5	10	6	30	10
+sub-PAT24	M	62	Meningioma I	5.91	414	3	5	23	16
+sub-PAT25	F	46	Glioma II	18.56	323.5	9	7	14	9
+sub-PAT26	M	61	Anaplastic astrocytoma III	59.21	336.5	7	6	39	10
+sub-PAT27	M	38	Astrocytoma II	13.24	285.5	7	7	14	10
+sub-PAT28	M	44	Oligodendroglioma II	11.49	272.5	10	5	29	13
+sub-PAT29	M	45	Oligo-astrocytoma III	36.2	362	10	7	22	14
+sub-PAT31	F	31	Oligodendroglioma II	4.24	559.5	9	7	34	16
